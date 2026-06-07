@@ -1,3 +1,5 @@
+git clone https://git.codecrafters.io/30aaeccacfd51fad codecrafters-shell-python
+cd codecrafters-shell-python
 c56186ac2d02831062072c0f7c093c2a91616008
 [![Banner](https://codecrafters.io/images/updated-byox-banner.gif)](https://codecrafters.io/github-banner)
 
